@@ -21,7 +21,7 @@ i didn't designed a pcb for this becuse i will use a breadboard (more easy to wo
 
 so you assemble the logic part and you have to put it in a place that the points wire is easily accessible and you got the bars not so far 
 
-then you have to wire up everything and install the button and display (with their mount) on the bars (you should use a bit of force to install it because it vibrate a lot)
+then you have to wire up everything and install the button and display (with their [mount](https://github.com/POLOLOLOFTE/Vespa-50-special-ECU/tree/main/3d%20vespa)) on the bars (you should use a bit of force to install it because it vibrate a lot)
 
 and if you start it up is should go
 
