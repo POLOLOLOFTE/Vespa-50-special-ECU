@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 30.5h | 9 |
+| Week 5 | Tier 3 | 28.25h | 9 |
 
 ## Contents
 
@@ -111,7 +111,7 @@ some immagination of the display (remember that the display is 1.2inch):
 
 ### 2026-11-07: ok this time i added a circuit before the octofotocopiator so it won't blew up for the back fire from the coil (around 200V 4A not what it was desing for) and the circuit should be preatty solid for o
 
-**5h**
+**4h** _(5h logged, adjusted by a reviewer)_
 
 ok this time i added a circuit before the octofotocopiator so it won't blew up for the back fire from the coil (around 200V 4A not what it was desing for) and the circuit should be preatty solid for other voltages and differents corrents (it's a old veicle so it's not perfect)
 btw i'm started to work on it:
@@ -131,7 +131,7 @@ yes i know this is messy but i'm to lazy to make it look better (it's understand
 
 ### 2026-11-08: this time i updated my github made the a 3d model for holding thedisplay, and button to the mirror (it's holded by 4 M3 screw) and i do some reserch for components to include them in my bom... i worke
 
-**7h**
+**5.75h** _(7h logged, adjusted by a reviewer)_
 
 this time i updated my github made the a 3d model for holding thedisplay, and button to the mirror (it's holded by 4 M3 screw) and i do some reserch for components to include them in my bom... i worked really hard.. because i got no time
 here is some picks:
