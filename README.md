@@ -44,6 +44,9 @@ you can personalize your code
 <img width="1107" height="695" alt="Screenshot 2026-11-03 165344" src="https://github.com/user-attachments/assets/05d3ccbc-9843-4b13-b07d-058ff9905793" />
 <img width="169" height="209" alt="Screenshot 2026-11-03 164758" src="https://github.com/user-attachments/assets/34c7a7b1-f465-4e9a-b33a-d4092ea428e3" />
 <img width="918" height="870" alt="Screenshot 2026-11-08 102136" src="https://github.com/user-attachments/assets/206e76f3-320c-4f9c-b943-5d03b5ffe715" />
+<img width="672" height="622" alt="Screenshot 2026-11-08 114546" src="https://github.com/user-attachments/assets/3036f13c-00e9-46dd-82a4-40554344266a" />
+<img width="1112" height="648" alt="Screenshot 2026-11-08 114524" src="https://github.com/user-attachments/assets/0910ae3d-a7e9-4b32-b506-4393dd4ebf59" />
+
 
 ## Things that you need:
 
