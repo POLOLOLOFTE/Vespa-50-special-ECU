@@ -31,7 +31,7 @@ you need to connect the ESP 32 to a 5V source and then you haveto connect the ho
 
 and then you could connect the ESP32 to your phone and you can send packages via bluethoot for the Gps (I use Serial Bluethoot Terminal)
 
-> [^Experimental^] my code is not that great so don't worry if it dosn't work at all
+> [ ^Experimental^ ] my code is not that great so don't worry if it dosn't work at all
 
 ## Controls
 
