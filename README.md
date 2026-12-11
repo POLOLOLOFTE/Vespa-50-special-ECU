@@ -8,14 +8,14 @@ but i will do what i can:
 
 there is and input from the points in the engine and then that input will be converted in more usable sorce of energy around 200V in AC so the Octofotocoapiator can accually register the signal
 
-> [Note:] the signal from the points is very unregoladed and it has got a bad backfire (magnetally) so it will burts the led inide the Octofotocopiator
+> Note: the signal from the points is very unregoladed and it has got a bad backfire (magnetally) so it will burts the led inide the Octofotocopiator
 
 after getting the signal right it goes from a gpio in a ESP32 (it's great even an arduino it's just slower)
 
 and then ino get displayed on a oled display
 
 ## Assembly
-> [Note:] This is designer for the Vespa 50 special but it can applyed to other veicles (mostly old monopeds)
+> **Note:** This is designer for the Vespa 50 special but it can applyed to other veicles (mostly old monopeds)
 
 i didn't designed a pcb for this becuse i will use a breadboard (more easy to work)
 
@@ -31,7 +31,7 @@ you need to connect the ESP 32 to a 5V source and then you haveto connect the ho
 
 and then you could connect the ESP32 to your phone and you can send packages via bluethoot for the Gps (I use Serial Bluethoot Terminal)
 
-> [ ^Experimental^ ] my code is not that great so don't worry if it dosn't work at all
+> **^Experimental^** my code is not that great so don't worry if it dosn't work at all
 
 ## Controls
 
