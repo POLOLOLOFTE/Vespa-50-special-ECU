@@ -29,6 +29,12 @@ and if you start it up is should go
 
 so it's a custom support to hold the weight of the display and button on the rearview mirror and make it cleaner an more professional... i tryed to make it water proof but i cannot do it quiet well so i wouldn' use it when it rain and i will ceack it often for signs of falliure
 
+it's made up from 3 components: the main frame, the cap and the small clawg that hold it to the mirror...
+
+it's put up by gluing the display and screw the button in their places on the cap, they you have to prewire everything trough the inner channels of the main frame and after that you have to glue them togheter
+
+after assemble it you have to adjust it on the mirror and then you have to screw in the claw soit stays where it is
+
 ## Input and Output
 
 you need to connect the ESP 32 to a 5V source and then you haveto connect the hole system to the points for it to works
