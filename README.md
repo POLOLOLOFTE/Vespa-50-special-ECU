@@ -23,7 +23,13 @@ so you assemble the logic part and you have to put it in a place that the points
 
 then you have to wire up everything and install the button and display (with their cad) on the bars (you should use a bit of force to install it because it vibrate a lot)
 
-and if you start it up is should go
+and if you start it up is should go.
+
+the wireing (in my case i will use wires because they are cheaper and my vespa hant's got any kind of molex connector) should be made mostly on a single spot, everything outside the box where ONLY the OLED and button sits (there are 5 wires that goes to the box)
+
+and they came from the place where everything is still and easilly accesible and near the engine spark cut wire (in my case the compartment)
+
+in the compartment should be the ESP32 (i got the Devkit but you can use anykind but it need to have the bluethoot)   
 
 ### some info about the [cad](https://github.com/POLOLOLOFTE/Vespa-50-special-ECU/tree/main/3d%20vespa)
 
