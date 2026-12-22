@@ -90,3 +90,10 @@ you can personalize your code
 - A USB cable with data lines for programming the ESP32
 - Basic tools (soldering iron, wire cutters, etc.)
 
+
+## List of parts<->What number in the chametic are:
+R1-R2 15Kohm 2w metal wire
+R3 10ohm
+C1 100nf 400V
+J3-J4 The HCPL-3700
+The ESP32 and the Oled display you can see them
