@@ -31,7 +31,7 @@ the wireing (in my case i will use wires because they are cheaper and my vespa h
 
 and they came from the place where everything is still and easilly accesible and near the engine spark cut wire (in my case the compartment)
 
-in the compartment should be the ESP32 (i got the Devkit but you can use anykind but it need to have the bluethoot) The resistors and the capacitor and The H
+in the compartment should be the ESP32 (i got the Devkit but you can use anykind but it need to have the bluethoot) The resistors and the capacitor and The HCPL-3700
 
 ### some info about the [cad](https://github.com/POLOLOLOFTE/Vespa-50-special-ECU/tree/main/3d%20vespa)
 
